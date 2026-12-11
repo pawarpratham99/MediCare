@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Environment variables (NEVER commit secrets)
+.env
+backend/.env
+frontend/.env
+
+# Production builds & logs
+dist/
+build/
+*.log
